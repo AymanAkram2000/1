@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Stylist AI",
+  "description": "An AI-powered virtual try-on application that allows users to visualize outfits on a model in different settings. Upload a model image, select clothing items, and describe a background to generate a photorealistic image.",
+  "requestFramePermissions": []
+}

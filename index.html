@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virtual Stylist AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: 'hsl(262, 83%, 58%)',
+                '50': 'hsl(265, 91%, 95%)',
+                '100': 'hsl(265, 92%, 90%)',
+                '200': 'hsl(264, 91%, 83%)',
+                '300': 'hsl(264, 90%, 74%)',
+                '400': 'hsl(263, 87%, 66%)',
+                '500': 'hsl(262, 83%, 58%)',
+                '600': 'hsl(262, 76%, 52%)',
+                '700': 'hsl(262, 70%, 45%)',
+                '800': 'hsl(262, 65%, 38%)',
+                '900': 'hsl(263, 58%, 31%)',
+                '950': 'hsl(263, 60%, 20%)',
+              },
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
